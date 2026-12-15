@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="../AdminServer/AdminServer.vcxproj" Id="f4038f94-c4ca-4bbc-b758-77132550af4f" />
+  <Project Path="Messenger.vcxproj" Id="969e85af-9994-4876-9649-e10e72718fba" />
+</Solution>
